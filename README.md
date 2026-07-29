@@ -1,1 +1,1 @@
-
+[![Deploy Next.js site to Pages](https://github.com/th3mujd11/th3mujd11.github.io/actions/workflows/nextjs.yml/badge.svg)](https://github.com/th3mujd11/th3mujd11.github.io/actions/workflows/nextjs.yml)
