@@ -1,7 +1,7 @@
 ---
 title: Web Challenge
 icon: fas fa-user-secret
-order: 4
+order: 5
 ---
 
 **Bio Preview.** Objective: make the page execute JavaScript that reads `window.FLAG` and displays it.

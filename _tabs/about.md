@@ -1,13 +1,13 @@
 ---
 icon: fas fa-info-circle
-order: 5
+order: 6
 ---
 
 I tinker with code, planes, and sometimes sleep schedules.
 
 My projects range from “kind of useful” to “why did I even build this,” and I wouldn’t have it any other way.
 
-[Writeups](/categories/writeups/) · [Web Challenge](/challenge/) · [HackTheArt articles](/categories/hacktheart/)
+[Writeups](/categories/writeups/) · [Web Challenge](/challenge/) · [HackTheArt](/hacktheart/)
 
 ## Contact
 
