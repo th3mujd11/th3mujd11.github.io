@@ -9,6 +9,12 @@ My projects range from “kind of useful” to “why did I even build this,” 
 
 [Writeups](/categories/writeups/) · [Web Challenge](/challenge/) · [HackTheArt articles](/categories/hacktheart/)
 
+## Contact
+
+- Business: [th3mujd11@hacktheart.ro](mailto:th3mujd11@hacktheart.ro)
+- School: [andrei-laurentiu.neculai-mirea@s.unibuc.ro](mailto:andrei-laurentiu.neculai-mirea@s.unibuc.ro)
+- LinkedIn: [in/th3mujd11](https://www.linkedin.com/in/th3mujd11)
+
 ## Now Playing
 
 <div id="track-widget">Loading...</div>

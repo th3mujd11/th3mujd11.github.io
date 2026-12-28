@@ -2,6 +2,14 @@
 - type: github
   icon: "fab fa-github"
 
+- type: email
+  icon: "fas fa-envelope"
+  noblank: true
+
+- type: linkedin
+  icon: "fab fa-linkedin"
+  url: "https://www.linkedin.com/in/th3mujd11"
+
 - type: lastfm
   icon: "fab fa-lastfm"
   url: "https://www.last.fm/user/th3mujd11"
