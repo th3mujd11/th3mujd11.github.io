@@ -1,7 +1,11 @@
-# O scrisoare pierduta
-## de I.L. Caragiale
-
 ---
+layout: page
+title: "O scrisoare pierduta"
+permalink: /hidden/O_scrisoare_pierduta.html
+sitemap: false
+---
+
+## de I.L. Caragiale
 
 ### Intro
 
@@ -28,9 +32,8 @@ Aceest conflict este alimentat de-a lungul piesei printr-o serie de actiuni urma
 Ca in orice comedie, conflictul se sfarseste fericit, toata lumea se impaca la o festivitate condusa de Catavencu, acesta demonstrand ca miza confruntarii a fost superficiala si ca cei lipsiti de caracter pot coexista usor.
 
 ### Scene si secvente
+
 Ca in orice comedie, conflictul se sfarseste fericit cei implicati impacandu-se si adunandu-se la o festivitate condusa de Catavencu, aceasta impacare demonstrand ca miza confruntarii a fost superficiala si ca cei lipsiti de caracter pot usor sa coexiste.
-
-
 
 O scena  semnificativa pentru temele comediei apare in actul 1 scena 9 si cuprinde dialogul dintre Tipatescu si Trahanache de dupa aflarea continutului scrisorii compromitatoare. Relatia dintre cei doi, dezvaluie contrastul dintre aparenta si esenta tipice comediei, mai exact falsitatea relatiei de prietenie. De fapt, povestea de dragoste adulterina dintre Zoe si Tipatescu este cea care alimenteaza conflictul principal al operei, cel de confruntare(era alt cuvant aici) politica. 
 
@@ -41,16 +44,11 @@ Intriga politica, declasata de Catavencu prin gasirea scrisorii compromitatoare 
 De aceea, pentru a evita demascarea politica, il invita [e Catavencu sa discute pentru a vedea ce le cere in schimb. In scena 9 din actul 2, este prezentat dialogul dintr Tipatescu si Trahanache, fiind o scena semnificativa pentru evidentierea moravurilor politice. Tipatescu se arata generos fata de Catavencu, oferindu-i favoruri politice, chiar daca aceste favoruri sunt acte de coruptie: ii ofera postul de avocat al statului, unul de primar, o mosie, insa ambitiosul Catavencu vrea mai mult si anume mandatul de deputat. Neputand sa-l convinga, Tipatescu apeleaza la aargumentul cu batul ceea ce il injoseste. Asadar scena dezvaluie moravurile politice guvernate de santaj, abuzuri in locul unei mentalitati care sa fie promovate ideile principiale juste cu un interes spre dezvoltarea societatii.
 
 ### Final stuff
-In cele din urma, conflictul se aplaneaza gratie lui Zoe, cea care are abilitatea de a-i convinge pe cei doi, Trahanache si Tipatescu sa-l voteze pe Catavencu pentru a evita demascarea publica.
 
+In cele din urma, conflictul se aplaneaza gratie lui Zoe, cea care are abilitatea de a-i convinge pe cei doi, Trahanache si Tipatescu sa-l voteze pe Catavencu pentru a evita demascarea publica.
 
 Conflictul se reaprinde cand de la centru soseste o depesa care propune sustinerea unui alt candidat, Agamemnon Dandanache. Cei care fusesera adversari se regrupeaza si decisa sa lupte impotriva guvernului
 
 Deznodamantul piesei este clarificat de Cetateanul Turmentat, cel care restituie scrisoarea lui Zoe, Catavencu fiind astfel dezarmat. Intreaga tensine conflictuala se stinge in scena finala in care santajistul Catavencu este pus de catre Zoe sa organizeze festivitatea data in cinstea noului candidat. Toti se impaca intr-o scena ridicola care aduce in prim-plan politicienii lipsiti de scrupule, inculti, imorali. Ultima replica "Curat constitutional, muzica, muzica" este involuntar ironica si in chip moralizator surprinde o lume pe dos, imorala si neconstitutionala.
 
----
-Daca ai ajuns pana aici regele meu poti sa o iei de la inceput sigur nu ai invatat tot 
-
-
-
- 
+Daca ai ajuns pana aici regele meu poti sa o iei de la inceput sigur nu ai invatat tot

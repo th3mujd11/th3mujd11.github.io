@@ -1,0 +1,15 @@
+# Icons at the bottom of the sidebar
+- type: github
+  icon: "fab fa-github"
+
+- type: lastfm
+  icon: "fab fa-lastfm"
+  url: "https://www.last.fm/user/th3mujd11"
+
+- type: hacktheart
+  icon: "fas fa-flag"
+  url: "https://hacktheart.ro"
+
+- type: rss
+  icon: "fas fa-rss"
+  noblank: true

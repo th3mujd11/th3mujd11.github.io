@@ -1,16 +1,17 @@
-# Hanul Ancutei / Fantana dintre plopi 
+---
+layout: page
+title: "Hanul Ancutei / Fantana dintre plopi"
+permalink: /hidden/hanul_ancutei.html
+sitemap: false
+---
+
 ## Mihail Sadoveanu
 
----
-
 ## Intro
+
 Fantana dintre plopi este o creatie a lui Mihail Sadoveanu. Volumul sadovenian contine 9 povestiri, toate avand ca supra tema povestirea/istorisirea, ca forma a fiintei umane de a se confesa sau de a relata intamplari de viata semnificante. 
 
-
-
 Cea de-a  patra povestire, "Fantana dintre plopi" are ca tema iubirea tragica si constituie o povestire incadrata in seria marilor povestiri de la han. 
-
----
 
 ## Compozitional
 
@@ -18,16 +19,11 @@ Din punct de vedere compozitional, povestirea este alcatuita pe baza tehnicii po
 
 Secventa prin care se concretizeaza rama povestirii are functii multiple. Creaza atmosfera de la han favorabila povestirilor, si prin prezenta comisului Ionita si a hangitei este favorizat un intreg ritual prin care se introduce fiecare narator. Atmosfera de la han este creata si datorita elementelor ce tin de spatiu si de timp. Astfel hanul ce "era cetate" avea imaginea unui spatiu sigur. Timpul "intr-o toamna aurie", timpde poveste in care se aluneca in **atemporalitate**. Apoi, ceremonialul povestiriieste intretinuit de catre comisul Ionita, cel care pare ca initiaza o ??? a povestitorilor si ii aduce in prim plan pe cei care urmeaza sa se confeseze. La randul ei hangita mentine atmosfera calda fiind gazda primitoare care isi ospata musafirii sositi de la han.
 
----
-
 ## Ramele compozitiei
 
 Totodata, rama povestirii are rolul de a aduce in lumina si personajul urmatoarei povestiri. Primele detalii referitoare la Neculai Isac il portretizeaza pe acesta ca fiind misterios si, ulterior portretul este nuantat prin multiple detalii fizionomice, vestimentare si gestuale. Astfel, vestimentatia ii portretizeaza statutul social de boier, fizionomia il portretizeaza ca un om trecut prin viata si marcat de o experienta tragica prin pierderea unui ochi. O trasatura morala a acestuia ce constituie si pretextul pentru istorisirea sa este oferita de catre comisul Ionita, care prezentaundau-l oaspetilor de la han, dornici sa asculte povesti despre intamplari  infioratoare din trecut.
 
-
 Cel de-al doilea plan al povestirii, povestirea propiu-zisa, este caracterizata de schimbarea vocii narative, Neculai Isac find naratorul personaj ce povesteste intamplarea din vremea tineretii lui in timpul careia si-a pierdut un ochi. Intamplarea are legatura cu firea aventuriera a capitanului de mazil, Neculai Isac si cu iubirile lui sperficiale.
-
----
 
 ## Episoade 
 
@@ -39,10 +35,6 @@ Cea de-a treia intalnire a indragostitilor constituie punctul culminant al actiu
 
 Episodul final se constituie dintr-o constientizare tardiva(intraziata) a superficialitatii sentimentelor lui Neculai Isac, fiindca acesta isi da seama ca traieste din cauza iubirii fetei fata de el. Iubirea tragica a Margai are valoare moralizatoare si pentru aventurierul care intelege ca sentimentele de iubire pot fi profunde datorita gestului sacrificiului pe care-l face Marga. In plan simbolic, N.Isac a pierdut o iubirea adevarata dar a castigat cunoasterea propriilor sentimente si ce putere poate avea iubirea. Dupa terminarea povestirii Neculai Isac ramane mut pentru ca aceasta spovedanie l-a facut sa retraiasca intamplarea din trecut. Gratie isorisirii sale, Marga traieste ca o eroina simbolica pentru iubirea puternica in timp ce Neculai Isac poarta in sine povara mortii tinerei.
 
----
-
 ## Ending
 
 Asadar, povestirea lui Sadoveanu este o ilustrare artistica a tehnicii povestiri, impresionand prin oralitatea stilului ca si prin aducerea in prim-plan a unei situatii individuale care devine o experienta a cunoasterii de sine, a maturizarii prin iubire.
-
-

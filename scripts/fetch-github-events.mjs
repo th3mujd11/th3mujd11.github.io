@@ -1,13 +1,12 @@
 #!/usr/bin/env node
-import { writeFileSync, mkdirSync } from "fs";
+import { writeFileSync } from "fs";
 
 const GITHUB_USER = "th3mujd11";
 const token = process.env.GH_EVENTS_TOKEN;
 
 if (!token) {
   console.warn("GITHUB_TOKEN not set — writing empty events file");
-  mkdirSync("public", { recursive: true });
-  writeFileSync("public/github-events.json", "[]");
+  writeFileSync("github-events.json", "[]");
   process.exit(0);
 }
 
@@ -24,8 +23,7 @@ const res = await fetch(
 
 if (!res.ok) {
   console.error(`GitHub API error: ${res.status} ${res.statusText}`);
-  mkdirSync("public", { recursive: true });
-  writeFileSync("public/github-events.json", "[]");
+  writeFileSync("github-events.json", "[]");
   process.exit(0);
 }
 
@@ -63,6 +61,5 @@ for (const ev of pushEvents) {
   } catch {}
 }
 
-mkdirSync("public", { recursive: true });
-writeFileSync("public/github-events.json", JSON.stringify(pushEvents));
-console.log(`Wrote ${pushEvents.length} push events to public/github-events.json`);
+writeFileSync("github-events.json", JSON.stringify(pushEvents));
+console.log(`Wrote ${pushEvents.length} push events to github-events.json`);

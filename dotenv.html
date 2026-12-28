@@ -1,0 +1,39 @@
+---
+layout: null
+permalink: /.env.html
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.env</title>
+<meta name="description" content="ASCII Rickroll easter egg.">
+<link rel="icon" href="/favicon.gif">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: rgb(10, 10, 10); color: rgb(244, 244, 244); }
+  pre { margin: 0; font-family: "Courier New", monospace; white-space: pre-wrap; line-height: 1.2; font-size: 1vw; }
+  @media (max-width: 1500px) { pre { font-size: 1.5vw; } }
+  @media (max-width: 1000px) { pre { font-size: 2vw; } }
+  a { position: fixed; top: 0; right: 0; padding: 2rem; color: rgba(255, 255, 255, 0.5); font-family: monospace; text-decoration: none; }
+  a:hover { color: #fff; }
+</style>
+</head>
+<body>
+<pre id="screen" aria-label="ASCII Rick Astley"></pre>
+<a href="https://github.com/juxtopposed/ascii-rickroll-js" target="_blank" rel="noopener noreferrer" aria-label="View ascii-rickroll-js on GitHub">(i)</a>
+<script type="module">
+  import frameSeq from '/assets/js/rickroll.js';
+  const LINES_PER_FRAME = 36;
+  const lines = frameSeq.split('\n').map((line) => line.trim());
+  const frames = [];
+  for (let i = 0; i < lines.length; i += LINES_PER_FRAME) frames.push(lines.slice(i, i + LINES_PER_FRAME).join('\n'));
+  const screen = document.getElementById('screen');
+  let n = 0;
+  const show = () => { screen.textContent = frames[n++ % frames.length]; };
+  show();
+  setInterval(show, 1000 / 15);
+</script>
+</body>
+</html>

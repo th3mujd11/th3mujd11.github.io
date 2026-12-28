@@ -5,7 +5,14 @@
 # Dependencies
 node_modules/
 
-# Next.js build output
+# Jekyll / Bundler
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+
+# Old Next.js build output
 .next/
 out/
 .turbo/
@@ -23,8 +30,6 @@ coverage/
 .env
 .env.*
 !.env.example
-!app/.env/
-!app/.env/**
 
 # Logs
 *.log
@@ -34,7 +39,7 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Generated at build time
-public/github-events.json
+/github-events.json
 
 # OS files
 .DS_Store

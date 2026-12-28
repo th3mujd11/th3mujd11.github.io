@@ -1,0 +1,4 @@
+# Merged into the theme's English locale. Chirpy leaves the page <title> empty
+# for custom tabs that have no entry here (key = tab title in lowercase).
+tabs:
+  web challenge: Web Challenge
