@@ -7,7 +7,7 @@ I tinker with code, planes, and sometimes sleep schedules.
 
 My projects range from “kind of useful” to “why did I even build this,” and I wouldn’t have it any other way.
 
-[CV](/cv.pdf) · [Writeups](/categories/writeups/) · [Web Challenge](/challenge/) · [HackTheArt articles](/categories/hacktheart/)
+[Writeups](/categories/writeups/) · [Web Challenge](/challenge/) · [HackTheArt articles](/categories/hacktheart/)
 
 ## Now Playing
 
